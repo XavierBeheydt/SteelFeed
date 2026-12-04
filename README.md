@@ -7,7 +7,7 @@ can read the feeds. Single user, shipped as one container.
 ## Status
 
 Nothing to run yet. Work is tracked in
-[issues](https://github.com/XavierBeheydt/steelfeed/issues), grouped by
+[issues](https://github.com/XavierBeheydt/SteelFeed/issues), grouped by
 milestone.
 
 ## Stack
